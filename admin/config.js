@@ -53,7 +53,7 @@
         api_root: origin + "/api/github",
       },
       publish_mode: "editorial_workflow",
-      locale: "pt",
+      locale: "en", // English for the proof; Portuguese ("pt") before Gabriela starts
       site_url: origin,
       display_url: "https://ourladyofaparecida.org",
       media_folder: "images/uploads",
