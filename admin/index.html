@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Editar o site · Edit the site</title>
+</head>
+<body>
+  <!--
+    Parish site editor (proof of the sign-in path).
+    Decap CMS is pinned to one version. Staff sign in with their diocesan Microsoft account;
+    every GitHub request goes through /api/github, which checks their level and saves with the
+    diocesan GitHub credential. The browser never holds a GitHub key.
+  -->
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script
+    src="https://unpkg.com/decap-cms@3.20.0/dist/decap-cms.js"
+    integrity="sha384-HwuwUUFG7xQ+KVx/w3JXTR0f8lFB70dK+z1dLpZcbwrE2d8r6b18AxDgX4iuUl12"
+    crossorigin="anonymous"></script>
+  <script src="/admin/config.js"></script>
+</body>
+</html>

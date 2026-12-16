@@ -81,6 +81,7 @@ function loadDesign() {
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("images");
   eleventyConfig.addPassthroughCopy("documents");
+  eleventyConfig.addPassthroughCopy("admin"); // the site editor page (Decap CMS)
 
   eleventyConfig.addDataExtension("yml,yaml", (contents) => yaml.load(contents));
 

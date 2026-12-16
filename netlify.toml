@@ -6,3 +6,16 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# The site editor's sign-in and GitHub gate (see admin/ and netlify/functions/).
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Keep the editor page out of search results and out of other sites' frames.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "same-origin"
